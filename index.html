@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Karabağ | Zafer Yolu</title>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="shade"></div>
+    <div id="hurt"></div>
+    <main id="menu" hidden>
+      <header><i></i> AZERBAYCAN &nbsp; / &nbsp; HİKÂYE MODU</header>
+      <section>
+        <h1>KARABAĞ</h1>
+        <h2>ZAFER YOLU</h2>
+        <nav id="items"></nav>
+      </section>
+      <aside><small>01 &nbsp; / &nbsp; 06</small><strong>Birliğe Katılım</strong></aside>
+      <footer>↑ ↓ &nbsp; Seç &nbsp; &nbsp; ENTER &nbsp; Onayla <span title="Guard Tower, Razor Wire Fence, Field Howitzer, Anti-Tank Hedgehog">3D: <a href="https://vinish.dev/free-3d-models/" target="_blank" rel="noopener">vinish.dev</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></footer>
+    </main>
+    <div id="hud" hidden>
+      <article>
+        <small id="chapter"></small>
+        <div id="task"></div>
+        <div id="team"></div>
+      </article>
+      <div id="compass"></div>
+      <div id="target"></div>
+      <div id="cross">+</div>
+      <div id="prompt"></div>
+      <div id="health"></div>
+      <div id="ammo"></div>
+      <div id="tips">
+        WASD &nbsp; Hareket　 SHIFT &nbsp; Koş　 C &nbsp; Çömel　 R &nbsp; Doldur　 V &nbsp; Kamera　 ESC
+        &nbsp; Menü
+      </div>
+    </div>
+    <div id="cinema" hidden><small id="tag"></small><button id="skip">ATLA &nbsp; [SPACE]</button></div>
+    <div id="sub"></div>
+    <div id="black"></div>
+    <audio id="recording" preload="auto" src="./ilham aliyev ses.mp3"></audio>
+    <button id="sound">SESİ AÇ</button>
+    <div id="loading">KARABAĞ &nbsp; / &nbsp; SAHNE HAZIRLANIYOR</div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
